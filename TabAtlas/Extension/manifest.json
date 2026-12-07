@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "TabAtlas • Dead-Link & Tab Declutterer",
+  "version": "1.0.0",
+  "permissions": [
+    "tabs",
+    "tabGroups",
+    "scripting"
+  ],
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "action": {
+    "default_title": "Open TabAtlas"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  }
+}
