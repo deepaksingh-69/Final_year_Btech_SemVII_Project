@@ -1,0 +1,12 @@
+[
+  {
+    "file": "image.onnx",
+    "url": "https://huggingface.co/Red-had1911/deepfake-detector-onnx/resolve/ae9cd3258b714a4afa4766c8c4de30bbde53dc0d/generative_detector.onnx",
+    "sha256": "d7bb021fc2622d1f746da29010ef02d07028a76ab8c7759b0406c1d6763d1e72"
+  },
+  {
+    "file": "voice.onnx",
+    "url": "https://huggingface.co/Tamarillo/voice-deepfake-guard-base/resolve/d4306e5d35c9e10eda5c2bc1496999c45664dc45/onnx/model_quantized.onnx",
+    "sha256": "9e0c9347326aa6a90a5c7b784a524f5c5cb1cd801f258d3087579a08e7323198"
+  }
+]
