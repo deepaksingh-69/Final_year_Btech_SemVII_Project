@@ -1,0 +1,7 @@
+variant,score,assessment,observations
+astronaut-jpeg45.jpg,0.0002449812050956674,Lower synthetic signal,512 x 512 pixels. Tile effects are model sensitivity measurements. No exact duplicate textured tile found on the sampled grid.
+generated-jpeg45.jpg,0.9999883896573419,Elevated synthetic signal,512 x 512 pixels. Tile effects are model sensitivity measurements. No exact duplicate textured tile found on the sampled grid.
+edited-jpeg45.jpg,0.0002277295500512036,Lower synthetic signal,512 x 512 pixels. Tile effects are model sensitivity measurements. Possible copy-move edit. The boxed 32-pixel tiles contain identical textured pixels.
+tts-noise.wav,0.788729,Elevated synthetic signal,10.0 seconds. Median of 6 usable speech windows. No exact repeated quarter-second block found on the sampled grid.
+quiet.wav,,Insufficient usable speech,2.0 seconds. Median of 0 usable speech windows. No exact repeated quarter-second block found on the sampled grid.
+short.wav,,Rejected,"Choose 1 to 120 seconds of speech, up to 8 channels and 192 kHz."

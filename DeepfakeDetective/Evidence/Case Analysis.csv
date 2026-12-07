@@ -1,0 +1,7 @@
+file,modality,score,assessment
+astronaut.png,Photo,0.0003933128569681179,Lower synthetic signal
+edited.png,Photo,0.0009711545830278515,Lower synthetic signal
+generated.png,Photo,0.9999992994270889,Elevated synthetic signal
+reader.ogg,Speech,0.001304,Lower synthetic signal
+repeated.wav,Speech,0.001819,Lower synthetic signal
+synthesized.wav,Speech,0.985247,Elevated synthetic signal

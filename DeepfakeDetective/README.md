@@ -33,3 +33,22 @@ Use **Source/build.ps1** to produce the executable. See **CREDITS.md** for model
 
 The local submission kit includes the executable, model weights, six example files, source code, two PowerPoint decks, report, synopsis, A4 poster, technical paper and local similarity comparison. The Evidence folder contains actual model outputs and exportable figures. The stress-test spreadsheet is a CSV. The public repository provides source and examples with a pinned weight-download script.
 
+
+## Verified demo results
+
+The packaged Windows executable reproduced the six example outputs. Scores show the models' responses on these examples. Accuracy on independently sampled media remains unmeasured.
+
+| Example | Synthetic score | Additional evidence |
+| --- | ---: | --- |
+| NASA photograph | 0.039% | Centre crop and nine masking measurements |
+| Generated astronaut | Above 99.99% | Centre crop and nine masking measurements |
+| Edited photograph | 0.097% | Identical textured patches at two positions |
+| Recorded reader | 0.130% | Scores across sampled speech windows |
+| Repeated speech edit | 0.182% | Identical audio blocks at 1.00 and 3.00 seconds |
+| Synthesized speech | 98.525% | Scores across sampled speech windows |
+
+[Six-case audit](Evidence/Case%20Analysis.csv) · [Compression, noise and boundary tests](Evidence/Stress%20Analysis.csv)
+
+![Edited photograph with tile masking and duplicate-patch boxes](Evidence/edited.png)
+
+![Synthetic speech scores for each sampled interval](Evidence/synthesized.png)
